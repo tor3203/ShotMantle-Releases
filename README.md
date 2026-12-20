@@ -1,16 +1,27 @@
-# ShotMantle downloads
+# ShotMantle for Windows
 
-## Download ShotMantle 1.0.1 for Windows x64
+ShotMantle is a review player for still images, image sequences and movies. Use it to compare versions, review layered compositions and leave frame-specific notes.
 
-- [Portable ZIP](https://github.com/tor3203/ShotMantle-Releases/releases/download/v1.0.1/ShotMantle-1.0.1-Portable-Windows-x64.zip)
-- [SHA-256 checksum](https://github.com/tor3203/ShotMantle-Releases/releases/download/v1.0.1/ShotMantle-1.0.1-Portable-Windows-x64.zip.sha256)
+## Download and run
 
-For future versions, see the [latest release](https://github.com/tor3203/ShotMantle-Releases/releases/latest).
+1. Open the [latest stable release](https://github.com/tor3203/ShotMantle-Releases/releases/latest) and download the **Portable Windows x64 ZIP** under **Assets**.
+2. In File Explorer, right-click the ZIP and choose **Extract All…**. Open the extracted **ShotMantle** folder and run **shotmantle.exe**. Keep the folders beside the executable together.
+3. Choose **Open Media…** on the welcome screen, or drag an EXR frame or movie into the Viewer. For a numbered image sequence, open any one frame.
 
-Extract the entire ZIP and run **shotmantle.exe**. Keep the bundled runtime folders beside it. See the release notes for FFmpeg, Visual C++ and upgrade instructions.
+OpenColorIO, its Python runtime and NumPy are included. For MP4/MOV playback and movie export, install [FFmpeg](https://ffmpeg.org/download.html), add the folder containing both `ffmpeg.exe` and `ffprobe.exe` to your Windows user PATH, and restart ShotMantle. If Windows reports a missing Visual C++ runtime DLL, install the [Microsoft Visual C++ Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 
-## Migrate from RC.3 or 1.0.0
+## First review
 
-If you use ShotMantle 1.0.0-rc.3 (RC.3) or 1.0.0, download the 1.0.1 Portable ZIP above manually once. Those versions still use the previous update feed. Extract 1.0.1 to a new folder and run **shotmantle.exe** to start using the public ShotMantle-Releases feed for future update checks.
+- **Source View** plays individual clips and sequences. Press **Space** to play or pause, **J/K/L** for reverse, pause and forward, and **I/O** to mark the playback range.
+- **Compare → Open B…** opens a second source. Choose **Wipe** to compare versions side by side across a movable divider.
+- **Color (F4)** opens the color controls. For an EXR review, enable **OCIO** and choose the config, input, display and view your project uses.
+- **Composition** arranges clips as layers. The blue timeline bar and **Cached x / y** show which frames are ready. For repeat playback, let the cache fill before pressing Play.
+- **Notes** adds frame notes and editable annotations. Use **File → Save Session As…** to save a `.shotmantle` file. Keep the original media accessible when reopening the session.
 
-This repository contains distribution information and release assets.
+Disk Cache is optional. To enable it, choose an SSD folder and a size limit in Settings. Use **Help → Check for Updates** to check the Stable channel.
+
+## Verify the ZIP or upgrade
+
+Download the matching **SHA-256** file from the release. In PowerShell, run `Get-FileHash .\ShotMantle-1.0.2-Portable-Windows-x64.zip -Algorithm SHA256` and compare the hash with the one in the downloaded file.
+
+Extract updates into a new folder and launch the new executable. Users on **1.0.0-rc.3** or **1.0.0** need to download from this repository manually once to move to the public update channel.
