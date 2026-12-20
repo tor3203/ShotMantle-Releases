@@ -22,6 +22,9 @@ OpenColorIO, its Python runtime and NumPy are included. For MP4/MOV playback and
 
 Disk Cache is optional. To enable it, choose an SSD folder and a size limit in Settings. Use **Help → Check for Updates** to check the Stable channel.
 
+<img width="843" height="1032" alt="image" src="https://github.com/user-attachments/assets/b49cf965-9404-442f-b8d6-8b4e01bcd0c9" />
+
+
 ## Verify the ZIP or upgrade
 
 Download the matching **SHA-256** file from the release. In PowerShell, run `Get-FileHash .\ShotMantle-1.0.2-Portable-Windows-x64.zip -Algorithm SHA256` and compare the hash with the one in the downloaded file.
