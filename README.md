@@ -1,3 +1,5 @@
+<img width="583" height="441" alt="image" src="https://github.com/user-attachments/assets/9a9e441e-066c-4a8e-82d2-7598b88d9bb3" />
+
 # ShotMantle for Windows
 
 ShotMantle is a review player for still images, image sequences and movies. Use it to compare versions, review layered compositions and leave frame-specific notes.
