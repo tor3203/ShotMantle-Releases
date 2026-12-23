@@ -10,6 +10,10 @@ In **Maya → Preferences → Applications → Sequence Viewing Applications**, 
 -maya %f -r %r -start_end %s %e
 ```
 
+![Maya Preferences showing the Image Sequence executable and Optional Flags fields under Sequence Viewing Applications](images/maya-optional-flags.png)
+
+Use the red outline to locate the two fields. In **Image Sequence**, browse to the executable in your extracted ShotMantle folder. In **Optional Flags**, copy the full line above, including `-maya` at the beginning.
+
 Maya supplies `%f` (media filename or sequence pattern), `%r` (FPS), `%s` (first frame), and `%e` (last frame). These placeholders belong in Maya. Pass actual values when running from a shell.
 
 | Flag | Accepted values | Default | Conditions and behavior |
